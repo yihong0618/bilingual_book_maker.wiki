@@ -13,6 +13,7 @@ That writes `my_book_bilingual.epub` next to `my_book.epub`. The default model i
 ## Where to go next
 
 - **Start here:** [Quick start](Quick-start) (one EPUB, one TXT, one PDF) and [Installation](Python) (pip, a checkout, [Docker](Docker)).
+- **Have a coding agent?** [Translate with an agent](Translate-with-an-agent): Codex or Claude Code with the repository's skill asks what you have, picks the flags and runs the tool for you.
 - **EPUB:** [the command most people need](Translate-an-EPUB), then [recommended settings](Recommended-settings-for-EPUB) for textbooks, small models and local servers; [plan mode](Plan-mode) and [session mode](Session-mode) explain what happens.
 - **PDF:** [PDF to bilingual EPUB](PDF-to-bilingual-EPUB) (two pages first, then the whole file), [recommended settings](Recommended-settings-for-PDF) per document type and system, and [installing the PDF extra](Installing-the-PDF-extra).
 - **Other formats:** [TXT](TXT), [SRT](SRT) and [Markdown](Markdown), one command each; [which page for which file](Which-page-for-which-file).

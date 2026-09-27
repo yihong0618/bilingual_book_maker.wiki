@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Quick start](Quick-start)
+- [Translate with an agent](Translate-with-an-agent)
 - **Installation**
   - [Python](Python)
   - [Docker](Docker)
