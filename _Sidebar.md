@@ -1,0 +1,48 @@
+- [Home](Home)
+- [Quick start](Quick-start)
+- **Installation**
+  - [Python](Python)
+  - [Docker](Docker)
+- **EPUB**
+  - [Translate an EPUB](Translate-an-EPUB)
+  - [Recommended settings](Recommended-settings-for-EPUB)
+  - [Plan mode](Plan-mode)
+  - [Session mode](Session-mode)
+  - **Evaluation**
+    - [Why 16 units per request](Why-16-units-per-request)
+    - [Why the session compacts at 8192](Why-the-session-compacts-at-8192)
+    - [Why the tool probes the endpoint](Why-the-tool-probes-the-endpoint)
+    - [Jev as the plan classifier](Jev-as-the-plan-classifier)
+- **PDF**
+  - [PDF to bilingual EPUB](PDF-to-bilingual-EPUB)
+  - [Recommended settings](Recommended-settings-for-PDF)
+  - [Which OCR engine](Which-OCR-engine)
+  - [Installing the PDF extra](Installing-the-PDF-extra)
+  - [PDF flags and the text route](PDF-flags-and-the-text-route)
+  - **Evaluation**
+    - [Why heading levels come from the page](Why-heading-levels-come-from-the-page)
+    - [Why formulas are pictures](Why-formulas-are-pictures)
+    - [Why a vision model reads scans better](Why-a-vision-model-reads-scans-better)
+    - [Which OCR engine reads a scan best](Which-OCR-engine-reads-a-scan-best)
+    - [Why docling-parse stays](Why-docling-parse-stays)
+    - [Where an LLM fixes layout](Where-an-LLM-fixes-layout)
+    - [How extraction was checked](How-extraction-was-checked)
+    - [Why docling](Why-docling)
+- **Other formats**
+  - [TXT](TXT)
+  - [SRT](SRT)
+  - [Markdown](Markdown)
+  - [Which page for which file](Which-page-for-which-file)
+- **Endpoints and models**
+  - [Translating with an LLM](Translating-with-an-LLM)
+  - [Provider file and extra models](Provider-file-and-extra-models)
+  - [Machine translation](Machine-translation)
+  - [Environment variables](Environment-variables)
+  - [Prompt files](Prompt-files)
+  - [Model and language notes](Model-and-language-notes)
+  - [Language tags](Language-tags)
+  - [Migrating from old flags](Migrating-from-old-flags)
+- **Reference**
+  - [Command line options](Command-line-options)
+  - [All evaluations](All-evaluations)
+  - [Disclaimer](Disclaimer)
