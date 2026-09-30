@@ -9,7 +9,6 @@
     - [Translate an EPUB](Translate-an-EPUB)
     - [Recommended settings](Recommended-settings-for-EPUB)
     - [Plan mode](Plan-mode)
-    - [Session mode](Session-mode)
   - **PDF**
     - [PDF to bilingual EPUB](PDF-to-bilingual-EPUB)
     - [Recommended settings](Recommended-settings-for-PDF)
@@ -23,8 +22,9 @@
     - [Which page for which file](Which-page-for-which-file)
   - **Endpoints and models**
     - [Translating with an LLM](Translating-with-an-LLM)
+    - [Session mode](Session-mode)
     - [Provider file and extra models](Provider-file-and-extra-models)
-    - [Machine translation](Machine-translation)
+    - [Translation services](Translation-services)
     - [Environment variables](Environment-variables)
     - [Prompt files](Prompt-files)
     - [Model and language notes](Model-and-language-notes)
@@ -43,7 +43,7 @@
 - **中文**
   - [首页](首页)
   - [快速开始](快速开始)
-  - [用代理翻译](用代理翻译)
+  - [用智能体翻译](用智能体翻译)
   - **安装**
     - [Python 安装](Python-安装)
     - [Docker 安装](Docker-安装)
@@ -51,7 +51,6 @@
     - [翻译 EPUB](翻译-EPUB)
     - [EPUB 推荐设置](EPUB-推荐设置)
     - [计划模式](计划模式)
-    - [会话模式](会话模式)
   - **PDF**
     - [PDF 转双语 EPUB](PDF-转双语-EPUB)
     - [PDF 推荐设置](PDF-推荐设置)
@@ -65,8 +64,9 @@
     - [各类文件对应的页面](各类文件对应的页面)
   - **端点与模型**
     - [用大模型翻译](用大模型翻译)
+    - [会话模式](会话模式)
     - [提供方文件与额外模型](提供方文件与额外模型)
-    - [机器翻译](机器翻译)
+    - [翻译服务](翻译服务)
     - [环境变量](环境变量)
     - [提示词文件](提示词文件)
     - [模型与语言说明](模型与语言说明)
