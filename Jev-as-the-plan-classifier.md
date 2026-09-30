@@ -1,4 +1,4 @@
-# Can a dedicated classifier decide the plan? Jev against gpt-5.6-luna
+# Jev as the plan classifier: `--classify-model`, measured against gpt-5.6-luna
 
 ## Abstract
 
@@ -67,7 +67,7 @@ That was one book and 31 signatures, so 0.75 was a hint, not a setting. The gate
 - The default classifier stays the translating model.
 - First round: the abstain threshold stayed at 0.5; the four low-confidence skips were recorded, not judged (two URLs, a single letter and a bare author name, which a reading edition could keep or translate).
 - Second round: the requests are lean (the shared text sent once), and the threshold became an asymmetric gate. A `skip` below it becomes `translate`; a `translate` is taken at any probability. Content is never lost to a doubtful skip.
-- The gate is 0.95 on the chosen option's probability, from the corpus measurement above. `--classify-min-confidence P` moves it for a run (`BBM_JEV_MIN_CONFIDENCE` does the same without the flag; the flag wins) for a run.
+- The gate is 0.95 on the chosen option's probability, from the corpus measurement above. `--classify-min-confidence P` moves it for a run (`BBM_JEV_MIN_CONFIDENCE` does the same without the flag; the flag wins).
 
 What would change it: a comparison on more books, with verdicts judged against what a reader wants, and a price for both arms.
 
@@ -78,5 +78,3 @@ What would change it: a comparison on more books, with verdicts judged against w
 - The key was a gateway key, so TypeSafe's own address was not exercised live (it answered 401 to that key).
 - Token counts only; no money comparison.
 - Agreement with luna is not correctness: luna's verdicts were not judged either.
-
-Source: docs/260923-feat-ENDPOINT_OVERRIDES_CLASSIFIER_JEV.md (first round); docs/260924-feat-JEV_LEAN_REQUESTS_GATE_COMPATIBLE_ENDPOINTS.md (second round, the gate finding); docs/260924-eval-JEV_CONFIDENCE_THRESHOLD.md (the gate's value) (repository, dated records)

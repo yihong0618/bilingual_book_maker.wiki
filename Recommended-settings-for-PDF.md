@@ -28,7 +28,7 @@ The route needs the [PDF extra](Installing-the-PDF-extra) and Pandoc 3.1.12 or n
 | a scan whose text layer is garbage | `--pdf-ocr --ocr-replace-layer --ocr-lang <lang>` | every page is read again by the OCR engine | [Scan with a bad text layer](#by-document-type) |
 | a paper, or anything with code listings | `--img-model gpt-5.6-luna` | a vision model fixes author lines taken for headings and listings read as footnotes, about 3,000 prompt tokens a page | [Correcting region roles](PDF-to-bilingual-EPUB#correcting-region-roles-with-a-vision-model) |
 | a long book you want a chapter at a time | `--pages 12-30` | each range gets its own book and never overwrites another | [PDF flags](PDF-flags-and-the-text-route) |
-| full of maths | nothing extra | display formulas are kept as pictures by default | [Why formulas are pictures](Why-formulas-are-pictures) |
+| full of maths | nothing extra | display formulas are kept as pictures by default | [PDF flags](PDF-flags-and-the-text-route) |
 | translated with names or terms that must hold | `--glossary terms.txt` | pinned renderings, sent only with the blocks they occur in | [Session mode](Session-mode) |
 | on a machine whose GPU misbehaves | `--device cpu` | the same text, only slower | [By system](#by-system) |
 
@@ -85,7 +85,7 @@ python make_book.py \
   --img-model gpt-5.6-luna
 ```
 
-Heading levels come out exact on most papers (187 of 195 headings across 20 arXiv papers, see [the evaluation](Why-heading-levels-come-from-the-page)). `--img-model` demotes an author line or a figure label taken for a heading, for about 3,000 prompt tokens a page; leave it out to spend nothing on it. Leave out the bibliography with `--pages` if you do not want to pay for it.
+Heading levels come out exact on most papers (187 of 195 headings across 20 arXiv papers). `--img-model` demotes an author line or a figure label taken for a heading, for about 3,000 prompt tokens a page; leave it out to spend nothing on it. Leave out the bibliography with `--pages` if you do not want to pay for it.
 
 </details>
 
@@ -146,7 +146,7 @@ python make_book.py \
   --use_context session
 ```
 
-Horizontal text reads well. **Vertical text** (traditional books set top to bottom, right to left) comes out with its columns in the wrong order. Check `source.md` before you translate a vertical scan. See [Why a vision model reads scans better](Why-a-vision-model-reads-scans-better).
+Horizontal text reads well. **Vertical text** (traditional books set top to bottom, right to left) comes out with its columns in the wrong order. Check `source.md` before you translate a vertical scan.
 
 </details>
 
@@ -241,7 +241,7 @@ docker run --rm \
   --use_context session
 ```
 
-Add `--gpus all` on Linux or Windows (WSL2) with an NVIDIA card; the GPU works only on the amd64 image. See [Docker](Docker).
+With an NVIDIA card on Linux or Windows (WSL2), use the `pdf-cuda` tag (amd64 only) and add `--gpus all`. See [Docker](Docker).
 
 </details>
 
