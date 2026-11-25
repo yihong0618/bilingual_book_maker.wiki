@@ -8,7 +8,7 @@ The file's extension picks how it is read. Find yours:
 | a PDF | `python make_book.py --book_name book.pdf --to-epub --pages 1-2 --test` | [PDF to bilingual EPUB](PDF-to-bilingual-EPUB), [Recommended settings for PDF](Recommended-settings-for-PDF) |
 | a plain-text file | `bbook_maker --book_name book.txt --batch_size 20` | [TXT](TXT) |
 | subtitles | `bbook_maker --book_name talk.srt --accumulated_num 400` | [SRT](SRT) |
-| a Markdown document | `bbook_maker --book_name doc.md --prompt prompt_template.json --use_context session` | [Markdown](Markdown) |
+| a Markdown document | `bbook_maker --book_name doc.md --use_context session` | [Markdown](Markdown) |
 
 A PromptDown `.md` file is a prompt, not a book: it goes to `--prompt`, and a Markdown book goes to `--book_name`.
 
