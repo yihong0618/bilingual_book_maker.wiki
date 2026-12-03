@@ -152,7 +152,7 @@ Horizontal text reads well. **Vertical text** (traditional books set top to bott
 
 ## By system
 
-The route needs no GPU. The device changes the speed, never the text. Install from a clone of the repository; [Installing the PDF extra](Installing-the-PDF-extra) explains every line.
+The route needs no GPU. The device changes the speed, never the text. Install from a clone of the repository, or from PyPI with `"bbook_maker[pdf]"` in place of `".[pdf]"`; [Installing the PDF extra](Installing-the-PDF-extra) explains every line.
 
 <details>
 <summary>macOS (Apple silicon)</summary>
